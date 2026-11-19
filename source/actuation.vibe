@@ -1,0 +1,253 @@
+module <https://intenteco.org/phascolarctos-cinereus/actuation>;
+import "vibe:0.1/math" as m;
+import "vibe:0.3/nquin" as nquin;
+
+requires [capability("capability.invoke")];
+
+// Phascolarctos cinereus (Goldfuss, 1817) — Koala Runtime Actuation & Ethogram
+// Implements InstanceState64 ontogenetic stages & Bergmann latitudinal cline,
+// vertical trunk-bounding vs fork-sleep/folivory state machine, hepatic CYP2C
+// eucalypt terpene detoxification budget, and velar bellow pulse/aura hooks.
+
+let parity = nquin.wire.compute_wire_parity([80, 99, 105, 110, 65]);
+
+// Resolve deterministic InstanceState64 ontogenetic stage & Bergmann N-S cline bounds
+pure fn resolve_instance_state64(
+    seed: i64,
+    ontogenetic_age_norm: f64,
+    site_vigor: f64,
+    sex_dimorphism_flag: i64,
+    pouch_occupancy_flag: i64,
+    latitudinal_cline_01: f64,
+    coat_cinnamon_shift: f64
+) -> Record {
+    let age = m.clamp(ontogenetic_age_norm, 0.0, 1.0);
+    let vigor = m.clamp(site_vigor, 0.40, 1.25);
+    let cline = m.clamp(latitudinal_cline_01, 0.0, 1.0);
+    let cinnamon = m.clamp(coat_cinnamon_shift, -0.15, 0.15);
+
+    if age < 0.16 {
+        return {
+            stage_id: "pouch_joey",
+            age_norm: age,
+            height_scale: (0.08 + (age / 0.16) * 0.22) * vigor,
+            independent_locomotion: false,
+            supports_pouch_occupancy: false,
+            sternal_scent_gland_active: false,
+            velar_bellow_capable: false,
+            latitudinal_cline_01: cline,
+            coat_cinnamon_shift: cinnamon,
+            seed: seed
+        };
+    };
+    if age < 0.36 {
+        let t = (age - 0.16) / 0.20;
+        return {
+            stage_id: "back_riding_juvenile",
+            age_norm: age,
+            height_scale: (0.30 + t * 0.28) * vigor,
+            independent_locomotion: true,
+            supports_pouch_occupancy: false,
+            sternal_scent_gland_active: false,
+            velar_bellow_capable: false,
+            latitudinal_cline_01: cline,
+            coat_cinnamon_shift: cinnamon,
+            seed: seed
+        };
+    };
+    if age < 0.60 {
+        let t = (age - 0.36) / 0.24;
+        return {
+            stage_id: "subadult_disperser",
+            age_norm: age,
+            height_scale: (0.58 + t * 0.26) * vigor,
+            independent_locomotion: true,
+            supports_pouch_occupancy: false,
+            sternal_scent_gland_active: false,
+            velar_bellow_capable: false,
+            latitudinal_cline_01: cline,
+            coat_cinnamon_shift: cinnamon,
+            seed: seed
+        };
+    };
+
+    let t = (age - 0.60) / 0.40;
+    if sex_dimorphism_flag == 1 {
+        return {
+            stage_id: "adult_male",
+            age_norm: age,
+            height_scale: (0.92 + t * 0.26) * vigor * (0.94 + 0.12 * cline),
+            independent_locomotion: true,
+            supports_pouch_occupancy: false,
+            sternal_scent_gland_active: true,
+            velar_bellow_capable: true,
+            latitudinal_cline_01: cline,
+            coat_cinnamon_shift: cinnamon,
+            seed: seed
+        };
+    };
+
+    return {
+        stage_id: "adult_female",
+        age_norm: age,
+        height_scale: (0.84 + t * 0.18) * vigor * (0.94 + 0.12 * cline),
+        independent_locomotion: true,
+        supports_pouch_occupancy: pouch_occupancy_flag == 1,
+        sternal_scent_gland_active: false,
+        velar_bellow_capable: false,
+        latitudinal_cline_01: cline,
+        coat_cinnamon_shift: cinnamon,
+        seed: seed
+    };
+}
+
+// Hepatic CYP2C monooxygenase terpene & FPC detoxification budget
+pure fn evaluate_cyp2c_detox_budget(
+    leaf_intake_kg_day: f64,
+    cineole_mg_g: f64,
+    fpc_mg_g: f64,
+    hydration_01: f64
+) -> Record {
+    let intake_g = m.clamp(leaf_intake_kg_day, 0.05, 0.90) * 1000.0;
+    let cineole_load_mg = intake_g * m.clamp(cineole_mg_g, 2.0, 45.0);
+    let fpc_load_mg = intake_g * m.clamp(fpc_mg_g, 1.0, 35.0);
+    // Expanded CYP2C clearance capacity (~18,500 mg/day combined terpenoid/FPC threshold)
+    let cyp2c_capacity_mg_day = 18500.0 * (0.65 + 0.35 * m.clamp(hydration_01, 0.2, 1.0));
+    let total_load_mg = cineole_load_mg + 1.35 * fpc_load_mg;
+    let load_ratio_01 = m.clamp(total_load_mg / cyp2c_capacity_mg_day, 0.0, 1.5);
+    let clearance_headroom_01 = m.clamp(1.0 - load_ratio_01, 0.0, 1.0);
+    let foraging_satiety_halt = load_ratio_01 > 0.92;
+    return {
+        cineole_load_mg_day: cineole_load_mg,
+        fpc_load_mg_day: fpc_load_mg,
+        cyp2c_capacity_mg_day: cyp2c_capacity_mg_day,
+        detox_load_ratio_01: load_ratio_01,
+        clearance_headroom_01: clearance_headroom_01,
+        foraging_satiety_halt: foraging_satiety_halt
+    };
+}
+
+// Arboreal vertical trunk-bounding vs fork-sleep / folivory state machine
+effect fn step_pulse(
+    speed_m_s: f64,
+    turn_rate_rad_s: f64,
+    branch_incline_rad: f64,
+    social_bellow_drive_01: f64,
+    leaf_intake_kg_day: f64,
+    dt_sec: f64,
+    state64: Record
+) budget(steps: 5000) -> Record {
+    let spd = m.clamp(speed_m_s, 0.0, 2.8);
+    let incline = m.clamp(branch_incline_rad, 0.0, 1.57);
+    let bellow_drive = m.clamp(social_bellow_drive_01, 0.0, 1.0);
+    let detox = evaluate_cyp2c_detox_budget(leaf_intake_kg_day, 14.5, 8.2, 0.88);
+
+    let mut behavior_mode = "fork_sleep";
+    let mut macro_state = "idle";
+    let mut cervical_pitch = -0.12;
+    let mut forepaw_reach = 0.72;
+    let mut forepaw_grasp = 0.92;
+    let mut hindlimb_crouch = 0.68;
+
+    if !state64.independent_locomotion {
+        behavior_mode = "pouch_sheltered";
+        macro_state = "idle";
+        cervical_pitch = -0.18;
+        forepaw_reach = 0.25;
+        forepaw_grasp = 0.85;
+        hindlimb_crouch = 0.85;
+    } else if spd >= 0.30 && incline >= 0.65 {
+        behavior_mode = "vertical_trunk_bound";
+        macro_state = "alert_scan";
+        cervical_pitch = 0.18;
+        forepaw_reach = 0.92;
+        forepaw_grasp = 0.98;
+        hindlimb_crouch = 0.45;
+    } else if spd >= 0.30 && incline < 0.65 {
+        behavior_mode = "terrestrial_bound";
+        macro_state = "foraging_sniff";
+        cervical_pitch = -0.22;
+        forepaw_reach = 0.60;
+        forepaw_grasp = 0.40;
+        hindlimb_crouch = 0.40;
+    } else if !detox.foraging_satiety_halt && leaf_intake_kg_day > 0.25 && bellow_drive < 0.55 {
+        behavior_mode = "folivory_browse";
+        macro_state = "chewing";
+        cervical_pitch = 0.08;
+        forepaw_reach = 0.82;
+        forepaw_grasp = 0.88;
+        hindlimb_crouch = 0.62;
+    };
+
+    let bellow_active = state64.velar_bellow_capable && (bellow_drive >= 0.55);
+    if bellow_active {
+        cervical_pitch = 0.34;
+    };
+
+    let rig_step = capability.invoke("hypermedia.kinetics.rig_biomechanical_archetype", {
+        archetype: "phascolarctid_arboreal",
+        macro_state: macro_state,
+        speed_m_s: spd,
+        turn_rate_rad_s: m.clamp(turn_rate_rad_s, -2.0, 2.0),
+        dt_sec: m.clamp(dt_sec, 0.001, 0.1),
+        head_pitch: cervical_pitch,
+        forepaw_reach_01: forepaw_reach,
+        forepaw_grasp_01: forepaw_grasp,
+        hindlimb_crouch_01: hindlimb_crouch,
+        emit_emf_qac: false
+    });
+
+    let nla = capability.invoke("hypermedia.kinetics.evaluate_nla_channelbag", {
+        strips: [
+            {
+                name: "fork_sleep_to_trunk_bound",
+                start_time: 0.0,
+                end_time: 1.0,
+                weight: 1.0,
+                blend_mode: "replace",
+                start_val: [0.0, -0.12, forepaw_grasp],
+                end_val: [0.0, 0.22, 0.98],
+                transition: "cubic"
+            }
+        ],
+        eval_time: m.clamp(spd / 1.8, 0.0, 1.0)
+    });
+
+    return {
+        behavior_mode: behavior_mode,
+        macro_state: macro_state,
+        cervical_pitch_rad: cervical_pitch,
+        velar_bellow_active: bellow_active,
+        cyp2c_detox: detox,
+        nla_eval: nla,
+        rig: rig_step
+    };
+}
+
+// Aura hook: energy-conserving endotherm IR (36.1 C, 12.8 W BMR) & male velar bellow envelope
+effect fn evaluate_aura(
+    bmr_watts: f64,
+    body_temp_c: f64,
+    social_bellow_drive_01: f64,
+    state64: Record
+) budget(steps: 2000) -> Record {
+    let metabolic_gain = m.clamp(bmr_watts / 12.8, 0.5, 1.6);
+    let bellow_active = state64.velar_bellow_capable && (social_bellow_drive_01 > 0.55);
+    let bellow_amplitude = if bellow_active { m.clamp(social_bellow_drive_01, 0.55, 1.0) } else { 0.0 };
+
+    return {
+        body_temp_c: body_temp_c,
+        bmr_watts: bmr_watts,
+        ir_wavelength_nm: 9420.0,
+        metabolic_gain: metabolic_gain,
+        velar_bellow_active: bellow_active,
+        velar_bellow_amplitude: bellow_amplitude,
+        call_fundamental_hz: 45.0,
+        inhalation_snore_formant_hz: 180.0
+    };
+}
+
+// Default pulse / aura verification binding for Southern adult male Koala perched in eucalypt fork
+let default_state64 = resolve_instance_state64(617, 0.85, 1.0, 1, 0, 0.82, 0.05);
+let pulse = step_pulse(0.15, 0.02, 0.42, 0.72, 0.52, 0.033, default_state64);
+let aura = evaluate_aura(12.8, 36.1, 0.72, default_state64);

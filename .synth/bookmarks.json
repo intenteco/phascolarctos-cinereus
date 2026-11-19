@@ -1,0 +1,125 @@
+{
+  "schema": "synth.semantic-bookmarks/v1",
+  "items": [
+    {
+      "id": "afd-phascolarctos-cinereus",
+      "url": "https://biodiversity.org.au/afd/taxa/e9d6fbbd-1505-4073-990a-dc66c930dad6",
+      "kind": "taxon_authority",
+      "title": "Australian Faunal Directory (AFD) — Phascolarctos cinereus (Goldfuss, 1817)",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983431,
+      "updated_at": 1794983431
+    },
+    {
+      "id": "ala-phascolarctos-cinereus",
+      "url": "https://bie.ala.org.au/species/https://biodiversity.org.au/afd/taxa/e9d6fbbd-1505-4073-990a-dc66c930dad6",
+      "kind": "species_profile",
+      "title": "Atlas of Living Australia (ALA) — Phascolarctos cinereus (Koala)",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983431,
+      "updated_at": 1794983431
+    },
+    {
+      "id": "ala-api",
+      "url": "https://api.ala.org.au",
+      "kind": "api",
+      "title": "Atlas of Living Australia (ALA) APIs",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983431,
+      "updated_at": 1794983431
+    },
+    {
+      "id": "gbif-phascolarctos-cinereus",
+      "url": "https://www.gbif.org/species/2440012",
+      "kind": "taxon_backbone",
+      "title": "GBIF Backbone — Phascolarctos cinereus (Goldfuss, 1817) [speciesKey 2440012, genusKey 2440011]",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983431,
+      "updated_at": 1794983431
+    },
+    {
+      "id": "ncbi-phascolarctos-cinereus",
+      "url": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/38626/",
+      "kind": "taxonomy_molecular",
+      "title": "NCBI Taxonomy — Phascolarctos cinereus (TaxID 38626; genus Phascolarctos TaxID 38625)",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983431,
+      "updated_at": 1794983431
+    },
+    {
+      "id": "sprat-dcceew-koala",
+      "url": "https://www.environment.gov.au/cgi-bin/sprat/public/publicspecies.pl?taxon_id=85104",
+      "kind": "conservation_authority",
+      "title": "DCCEEW SPRAT — Phascolarctos cinereus (combined populations of Qld, NSW and the ACT, taxon_id 85104, EPBC Endangered)",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983431,
+      "updated_at": 1794983431
+    },
+    {
+      "id": "nsw-bionet-koala-profile",
+      "url": "https://www.environment.nsw.gov.au/threatenedspeciesapp/profile.aspx?id=10616",
+      "kind": "regional_profile",
+      "title": "NSW BioNet / Threatened Species Profile — Koala (Phascolarctos cinereus, id 10616)",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983431,
+      "updated_at": 1794983431
+    },
+    {
+      "id": "nsw-bionet",
+      "url": "https://www.environment.nsw.gov.au/topics/animals-and-plants/biodiversity/nsw-bionet",
+      "kind": "biodiversity_atlas",
+      "title": "NSW BioNet Atlas",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983431,
+      "updated_at": 1794983431
+    },
+    {
+      "id": "vic-deeca-koalas",
+      "url": "https://www.wildlife.vic.gov.au/our-wildlife/koalas",
+      "kind": "regional_profile",
+      "title": "Victorian DEECA Wildlife — Koalas in Victoria (southern morph & Victorian Koala Management Strategy)",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983431,
+      "updated_at": 1794983431
+    },
+    {
+      "id": "vic-biodiversity-atlas",
+      "url": "https://www.environment.vic.gov.au/conserving-threatened-species/victorian-biodiversity-atlas",
+      "kind": "biodiversity_atlas",
+      "title": "Victorian Biodiversity Atlas (VBA)",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983431,
+      "updated_at": 1794983431
+    },
+    {
+      "id": "tern-ontology",
+      "url": "https://w3id.org/tern/ontologies/tern/",
+      "kind": "ontology",
+      "title": "TERN Ontology",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983431,
+      "updated_at": 1794983431
+    },
+    {
+      "id": "local-contexts-tk-bc",
+      "url": "https://localcontexts.org/ontology/tk-bc.ttl#",
+      "kind": "biocultural_ontology",
+      "title": "Local Contexts Traditional Knowledge (TK) & Biocultural (BC) Labels Ontology",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983431,
+      "updated_at": 1794983431
+    }
+  ]
+}

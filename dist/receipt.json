@@ -1,0 +1,142 @@
+{
+  "binary": {
+    "path": "C:\\github\\synth\\target-prod\\debug\\synth-mcp.exe",
+    "sha256": "e2d9c98fd81cd7910a099275153a262c196ec25f24c8f5995f863a72a22e8f46",
+    "version": "0.1.0"
+  },
+  "catalog": {
+    "count": 150,
+    "sha256": "a23d4087e6d3327695f24297a0cf0a71021c40aaa24f1293d5e84a9924358d36"
+  },
+  "execution_host": "synth.production",
+  "handle_lifetime": "one source evaluation; only encoded resources in this receipt are durable",
+  "hmc": {
+    "bytes": 2946786,
+    "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-pcin-06b-r7.hmc",
+    "sha256": "5288b42627d042dc4121b66d92c72a66297db508793d52982ed7bf286ea001cb"
+  },
+  "inputs": [],
+  "limits": {
+    "accounting_scope": "per-revision logical component allowances; overlapping candidates and clones are not a process-peak or allocator bound",
+    "asset_work_units": 500000000,
+    "combined_logical_budget_bytes": 312475648,
+    "effective_asset_work_units": 498986468,
+    "effective_host_bytes": 236002432,
+    "evaluation_steps": 1013532,
+    "evaluation_workspace_bytes": 44040192,
+    "package_bytes": 335544320,
+    "resource_bytes": 67108864,
+    "source_available_bytes": 2097152,
+    "source_bytes": 253383,
+    "source_reservation_bytes": 32433024,
+    "source_reservation_kind": "conservative logical estimate, not an allocator bound",
+    "source_work_units": 1013532,
+    "standalone_wire_bytes": 4194304,
+    "total_resource_bytes": 268435456
+  },
+  "native_reviews": [],
+  "presentation_path": "\\\\?\\C:\\github\\synth\\production\\intenteco-pcin-06b-r7.html",
+  "producer": {
+    "id": "files",
+    "version": "2"
+  },
+  "quality_profile": "production16",
+  "requested_reviews": [
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-pcin-06b-r7-review-0",
+      "resource": "phascolarctos-cinereus.10d",
+      "status": "pending"
+    }
+  ],
+  "resources": [
+    {
+      "bytes": 92145,
+      "key": "blueprint.svg",
+      "kind": "svg",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-pcin-06b-r7\\blueprint.svg",
+      "sha256": "a904f7982795555c932aeab9c0221d7ba591ebacd3f6de7f1dc041f5116dc6cf"
+    },
+    {
+      "bytes": 46153,
+      "key": "fur-colour.png",
+      "kind": "png",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-pcin-06b-r7\\fur-colour.png",
+      "sha256": "bccad1d097a24aa7ee3a973e3ed54044df786ceaa3ab28cc228ac20b922ae29e"
+    },
+    {
+      "bytes": 53495,
+      "key": "fur-normal.png",
+      "kind": "png",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-pcin-06b-r7\\fur-normal.png",
+      "sha256": "ad387afdaf87a391a9784bf7647db7be3473d3b64885f6863f9c8f3be982ed5c"
+    },
+    {
+      "bytes": 16375,
+      "key": "fur-orm.png",
+      "kind": "png",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-pcin-06b-r7\\fur-orm.png",
+      "sha256": "dc93660b7b1aac01ec89e70eb07f760e25de55b63936d166ed4f72dd32ed9586"
+    },
+    {
+      "bytes": 1497,
+      "key": "hair-bsdf.png",
+      "kind": "png",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-pcin-06b-r7\\hair-bsdf.png",
+      "sha256": "97409b00b8d84cfd372ab1146c96d4d64a719d931d06295813e44141bfaa8d0a"
+    },
+    {
+      "bytes": 972416,
+      "key": "phascolarctos-cinereus-call.qac",
+      "kind": "qac",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-pcin-06b-r7\\phascolarctos-cinereus-call.qac",
+      "sha256": "7f7294daf91efc23fbad4248095d0bfc5afd2a6cff7b1bace95d5c65fe6b3c36"
+    },
+    {
+      "bytes": 790784,
+      "key": "phascolarctos-cinereus-field.emf",
+      "kind": "emf",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-pcin-06b-r7\\phascolarctos-cinereus-field.emf",
+      "sha256": "f7745dee8a134e29c51484b0df4744fd5346f79307d4eba297717c941ad9d302"
+    },
+    {
+      "bytes": 266096,
+      "key": "phascolarctos-cinereus-pbr.10d",
+      "kind": "10d",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-pcin-06b-r7\\phascolarctos-cinereus-pbr.10d",
+      "sha256": "d213a20b55ca1d93159080929a48dfead7573028b9fe92a0d9794ae7873ed871"
+    },
+    {
+      "bytes": 376944,
+      "key": "phascolarctos-cinereus.10d",
+      "kind": "10d",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-pcin-06b-r7\\phascolarctos-cinereus.10d",
+      "sha256": "2667fd4ed50596073e6b37ceaef264a83d593bdf2f2131052bb6616b68663ea4"
+    },
+    {
+      "bytes": 307,
+      "key": "rig-packet.json",
+      "kind": "json",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-pcin-06b-r7\\rig-packet.json",
+      "sha256": "bb710cb72dfab048c003ba1fc6a4b1f42068b26cd6206551ee36a2aad27c511c"
+    },
+    {
+      "bytes": 2798,
+      "key": "spectral-slice.png",
+      "kind": "png",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-pcin-06b-r7\\spectral-slice.png",
+      "sha256": "28c58beb175814fd1856598b6c10153d29f1424572456b3db8a63b10bdf04224"
+    },
+    {
+      "bytes": 68304,
+      "key": "turnaround.png",
+      "kind": "png",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-pcin-06b-r7\\turnaround.png",
+      "sha256": "2c70d6b502d878ce4a196c361e1faca99886ce75bc0eaa8b42d65e2f42b0d6fe"
+    }
+  ],
+  "review_status": "pending",
+  "schema": "synth.production-receipt/v1",
+  "source_sha256": "19ac210c89769e5b7d03eeff84fc0c8189e22ee3497b534dd619bfd84663ebbf",
+  "strict_replay_verified": true,
+  "visual_acceptance": "pending inspection"
+}

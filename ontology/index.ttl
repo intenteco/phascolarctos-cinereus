@@ -1,0 +1,104 @@
+# Phascolarctos cinereus (Goldfuss, 1817) — DCAT Dataset & Package Distribution Manifest
+# Work-Packet: ECO-WP-06A (IntentEco South-Eastern Australia Species Cohort)
+
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct:    <http://purl.org/dc/terms/> .
+@prefix dcat:   <http://www.w3.org/ns/dcat#> .
+@prefix prov:   <http://www.w3.org/ns/prov#> .
+@prefix dwc:    <http://rs.tdwg.org/dwc/terms/> .
+@prefix uberon: <http://purl.obolibrary.org/obo/UBERON_> .
+@prefix odrl:   <http://www.w3.org/ns/odrl/2/> .
+@prefix qualia: <urn:qualia:taxon:> .
+@prefix q42:    <urn:qualia:q42:> .
+@prefix rel:    <urn:qualia:release:phascolarctos-cinereus:> .
+@prefix member: <urn:qualia:member:phascolarctos-cinereus:> .
+
+qualia:phascolarctos_cinereus a dcat:Dataset ;
+    dct:title "Phascolarctos cinereus (Koala) Species Hypermedia Dataset"@en ;
+    dct:description "Authoritative taxonomic, UBERON anatomical, physiological (2 m caecum + CYP2C detox, 12.8 W BMR, velar vocal folds), biomechanical ROM, InstanceState64 ontogeny & latitudinal cline, trophic, and biocultural Country dataset for Phascolarctos cinereus (Goldfuss, 1817) across South-Eastern Australia."@en ;
+    dct:identifier <urn:qualia:taxon:phascolarctos_cinereus> , <did:q42:taxon:phascolarctos_cinereus> ;
+    odrl:hasPolicy "SocialPermissiveCommons" ;
+    dct:hasPart member:taxon-ttl ,
+                member:taxon-q42 ,
+                member:index-q42 ,
+                member:claims-ledger ,
+                member:organ-osteology ,
+                member:organ-myology ,
+                member:organ-integument ,
+                member:organ-visceral-acoustic ,
+                member:cad-vibe-planned ,
+                member:hmc-package-planned .
+
+member:taxon-ttl a dcat:Distribution ;
+    dct:title "Taxon & Biophysical Ontology Source (Turtle 1.1)"@en ;
+    dct:format "text/turtle" ;
+    dcat:accessURL <file:ontology/taxon.ttl> ;
+    q42:lifecycleStatus "authored_eco_wp_06a" .
+
+member:taxon-q42 a dcat:Distribution ;
+    dct:title "Sealed Taxon & Biophysical NQuin Volume (.q42)"@en ;
+    dct:format "application/vnd.qualia.q42" ;
+    dcat:accessURL <file:dist/taxon.q42> ;
+    prov:wasDerivedFrom member:taxon-ttl ;
+    q42:lifecycleStatus "compiled_eco_wp_06a" .
+
+member:index-q42 a dcat:Distribution ;
+    dct:title "Sealed DCAT Package Index NQuin Volume (.q42)"@en ;
+    dct:format "application/vnd.qualia.q42" ;
+    dcat:accessURL <file:dist/index.q42> ;
+    q42:lifecycleStatus "compiled_eco_wp_06a" .
+
+member:claims-ledger a dcat:Distribution ;
+    dct:title "Pinned 193-Row Model Production Claims Ledger (catalogue 2026-10-24.2)"@en ;
+    dct:format "application/json" ;
+    dcat:accessURL <file:dossier/claims.json> ;
+    q42:catalogueVersion "2026-10-24.2" ;
+    q42:catalogueSha256 "c0cb76151bf5d0776afaae4d59d7427efb65633bf359d3f4c2bda83c361c91cb" ;
+    q42:lifecycleStatus "initialized_eco_wp_06a" .
+
+member:organ-osteology a dcat:Distribution ;
+    dct:title "Anatomical Layer 0 — Osteology Inventory (UBERON:0001434, 24-Joint Arboreal Rig, Vestigial Coccyx)"@en ;
+    q42:uberonRoot "UBERON:0001434" ;
+    q42:subsystemList "UBERON:0003129, UBERON:0001759, UBERON:0001130, UBERON:0001353, UBERON:0002228, UBERON:0001421, UBERON:0002102, UBERON:0001271, UBERON:0003661, UBERON:0000981, UBERON:0002398, UBERON:0002387" ;
+    q42:lifecycleStatus "ontology_defined_cad_pending_eco_wp_06b" .
+
+member:organ-myology a dcat:Distribution ;
+    dct:title "Anatomical Layer 1 — Climbing Myology Inventory (UBERON:0001630, Biceps/Brachioradialis/Latissimus Dorsi)"@en ;
+    q42:uberonRoot "UBERON:0001630" ;
+    q42:subsystemList "UBERON:0003662, UBERON:0003663, UBERON:0002356, UBERON:0002255, UBERON:0001377" ;
+    q42:lifecycleStatus "ontology_defined_cad_pending_eco_wp_06b" .
+
+member:organ-integument a dcat:Distribution ;
+    dct:title "Anatomical Layer 2 — Woolly Pelage, Rhinarium, Male Sternal Gland, Tufted Pinnae & Schizodactylous/Syndactyl Extremities (UBERON:0002416)"@en ;
+    q42:uberonRoot "UBERON:0002416" ;
+    q42:subsystemList "UBERON:0002099, UBERON:0001756, UBERON:0004096, UBERON:0000029, UBERON:0001757, UBERON:0002398, UBERON:0002387, UBERON:0001452" ;
+    q42:lifecycleStatus "ontology_defined_cad_pending_eco_wp_06b" .
+
+member:organ-visceral-acoustic a dcat:Distribution ;
+    dct:title "Visceral Detoxification & Bioacoustic Inventory (2 m Caecum UBERON:0001153 + CYP2C Liver + Velar Vocal Folds)"@en ;
+    q42:uberonRoot "UBERON:0001153" ;
+    q42:subsystemList "UBERON:0001153, UBERON:0002107, UBERON:0001737, UBERON:0001734" ;
+    q42:lifecycleStatus "ontology_defined_cad_pending_eco_wp_06b" .
+
+member:cad-vibe-planned a dcat:Distribution ;
+    dct:title "Master 3-Layer VibeScript Zoological CAD Source (ECO-WP-06B Pending)"@en ;
+    dct:format "text/x-vibescript" ;
+    dcat:accessURL <file:source/phascolarctos-cinereus.vibe> ;
+    q42:lifecycleStatus "pending_eco_wp_06b" .
+
+member:hmc-package-planned a dcat:Distribution ;
+    dct:title "Verified Hypermedia Container (.hmc) + 10D Manifold + EMF + QAC (ECO-WP-06B Pending)"@en ;
+    dct:format "application/vnd.qualia.hmc" ;
+    dcat:accessURL <file:dist/phascolarctos-cinereus.hmc> ;
+    q42:lifecycleStatus "pending_eco_wp_06b" .
+
+rel:working a dcat:Dataset ;
+    dct:isVersionOf qualia:phascolarctos_cinereus ;
+    dct:identifier "working-eco-wp-06a" ;
+    rdfs:comment "Single species HMC architecture: individuals instantiate Phascolarctos cinereus via InstanceState64 (seed, ontogenetic_age_norm, height_scale, site_vigor, environmental_stress, latitudinal_cline_01) across stages {pouch_joey, back_riding_juvenile, subadult_disperser, adult_female, adult_male}."@en .
+
+qualia:phascolarctos_cinereus_template a rdfs:Class ;
+    rdfs:label "Phascolarctos cinereus Organism Template (InstanceState64)"@en ;
+    rdfs:comment "Organism template distinct from taxon concept, regional occurrence records, synthetic scene instances, and profile depictions (film, open_world_game, cartoon)."@en .

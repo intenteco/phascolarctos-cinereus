@@ -1,0 +1,120 @@
+{
+  "projection": {
+    "bounds_max": [
+      0.2556000053882599,
+      0.853380024433136,
+      0.1850000023841858
+    ],
+    "bounds_min": [
+      -0.22907625138759613,
+      -0.00953999999910593,
+      -0.18468999862670898
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 1.4908281564712524,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.013261877000331879,
+      0.4219200015068054,
+      0.00015500187873840332
+    ],
+    "colors": "canonical-SurfaceReading",
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 1.4908281564712524,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 24932,
+    "vertex_count": 12698,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 376944,
+    "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-pcin-06b-r7\\phascolarctos-cinereus.10d",
+    "sha256": "2667fd4ed50596073e6b37ceaef264a83d593bdf2f2131052bb6616b68663ea4"
+  },
+  "textures": {
+    "asset_key": "outputs/phascolarctos-cinereus.10d",
+    "hmc_sha256": "5288b42627d042dc4121b66d92c72a66297db508793d52982ed7bf286ea001cb",
+    "requested": 0,
+    "resident": 0
+  },
+  "views": [
+    {
+      "bytes": 290039,
+      "camera_distance_applied": 1.4908281564712524,
+      "camera_distance_requested": 1.4908281564712524,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.013261877000331879,
+        0.4219200015068054,
+        0.00015500187873840332
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "98a844ad38603eff0dbe7615bd46820519866373c1041233444c848ef23ee261",
+      "width": 2048
+    },
+    {
+      "bytes": 251895,
+      "camera_distance_applied": 1.4908281564712524,
+      "camera_distance_requested": 1.4908281564712524,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.013261877000331879,
+        0.4219200015068054,
+        0.00015500187873840332
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "1043319337da6457a0d3e0da26a90ca2bc5708e04c5993fadfcc9b79218ff308",
+      "width": 2048
+    },
+    {
+      "bytes": 303545,
+      "camera_distance_applied": 1.4908281564712524,
+      "camera_distance_requested": 1.4908281564712524,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.013261877000331879,
+        0.4219200015068054,
+        0.00015500187873840332
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "078244882746e4fc7cc1dd4ccfd0b7b3d206a3ab2abc8422e73306e9a5dbb66d",
+      "width": 2048
+    }
+  ]
+}
