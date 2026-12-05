@@ -1,0 +1,41 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/phascolarctos-cinereus>
+    a ecopunk:TaxonEmbodiment , dwc:Taxon ;
+    dwc:scientificName "Phascolarctos cinereus (Goldfuss, 1817)" ;
+    dwc:vernacularName "Koala" ;
+    dwc:family "Phascolarctidae" ;
+    dwc:order "Diprotodontia" ;
+    dwc:taxonConceptID <https://biodiversity.org.au/afd/taxa/e9d6fbbd-1505-4073-990a-dc66c930dad6> ;
+    ecopunk:gbifUsageKey "2440012"^^xsd:integer ;
+    ecopunk:alaOccurrenceCount "483291"^^xsd:integer ;
+    ecopunk:domesticationStatus "wild_indigenous" ;
+    ecopunk:adultHeightM "0.72"^^xsd:double ;
+    ecopunk:adultLengthM "0.48"^^xsd:double ;
+    ecopunk:adultMassKg "9.8"^^xsd:double ;
+    ecopunk:coreBodyTempC "36.1"^^xsd:double ;
+    ecopunk:basalMetabolicRateW "12.8"^^xsd:double ;
+    prov:wasDerivedFrom <https://biodiversity.org.au/afd/taxa/e9d6fbbd-1505-4073-990a-dc66c930dad6> .
+
+<https://ecopunk.org/entity/taxa/phascolarctos-cinereus> ecopunk:canGrazeTaxon <https://ecopunk.org/entity/taxa/eucalyptus-camaldulensis> .
+<https://ecopunk.org/entity/taxa/phascolarctos-cinereus> ecopunk:canGrazeTaxon <https://ecopunk.org/entity/taxa/eucalyptus-melliodora> .
+<https://ecopunk.org/entity/taxa/phascolarctos-cinereus> ecopunk:canGrazeTaxon <https://ecopunk.org/entity/taxa/eucalyptus-dalrympleana> .
+<https://ecopunk.org/entity/taxa/phascolarctos-cinereus> ecopunk:canGrazeTaxon <https://ecopunk.org/entity/taxa/eucalyptus-regnans> .
+<https://ecopunk.org/entity/taxa/phascolarctos-cinereus> ecopunk:canGrazeTaxon <https://ecopunk.org/entity/taxa/corymbia-aparrerinja> .
+<https://ecopunk.org/entity/taxa/phascolarctos-cinereus> ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/eucalyptus-camaldulensis> .
+<https://ecopunk.org/entity/taxa/phascolarctos-cinereus> ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/eucalyptus-melliodora> .
+<https://ecopunk.org/entity/taxa/phascolarctos-cinereus> ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/eucalyptus-dalrympleana> .
+<https://ecopunk.org/entity/taxa/phascolarctos-cinereus> ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/corymbia-aparrerinja> .
+
+{
+    ?animal ecopunk:taxon <https://ecopunk.org/entity/taxa/phascolarctos-cinereus> ;
+            ecopunk:grazesTarget ?plant .
+    ?plant ecopunk:taxon ?plantTaxon .
+    <https://ecopunk.org/entity/taxa/phascolarctos-cinereus> ecopunk:canGrazeTaxon ?plantTaxon .
+} => {
+    ?animal ecopunk:activatesMorph <https://ecopunk.org/entity/taxa/phascolarctos-cinereus#morph_forage_graze_posture> .
+    ?plant ecopunk:receivesDefoliationImpulse "0.18"^^xsd:double .
+} .
