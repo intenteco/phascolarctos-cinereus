@@ -15,8 +15,8 @@
       "last_run_at": 1794983659,
       "last_status": "ok",
       "last_sha256": "867e58e24eecb20b8f68f39f1d300ed202d17c414ac5668132535a7ae0795e24",
-      "last_q42": "C:\\github\\eco-intent\\phascolarctos-cinereus\\dist\\taxon.q42",
-      "production_q42": "C:\\github\\synth\\production\\intenteco-pcin-06a-taxon.q42",
+      "last_q42": "<workspace>\eco-intent\\phascolarctos-cinereus\\dist\\taxon.q42",
+      "production_q42": "<workspace>\synth\\production\\intenteco-pcin-06a-taxon.q42",
       "quin_count": 554,
       "run_count": 1
     },
@@ -34,8 +34,8 @@
       "last_run_at": 1794983660,
       "last_status": "ok",
       "last_sha256": "826b70b65fa260eec6366b614a3dd83e0ca4405eca5c197bbbfdc2744bb8badf",
-      "last_q42": "C:\\github\\eco-intent\\phascolarctos-cinereus\\dist\\index.q42",
-      "production_q42": "C:\\github\\synth\\production\\intenteco-pcin-06a-index.q42",
+      "last_q42": "<workspace>\eco-intent\\phascolarctos-cinereus\\dist\\index.q42",
+      "production_q42": "<workspace>\synth\\production\\intenteco-pcin-06a-index.q42",
       "quin_count": 76,
       "run_count": 1
     }

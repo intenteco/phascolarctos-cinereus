@@ -1,11 +1,11 @@
 ---
 "@context":
-  "@vocab": "https://qualiadb.org/schema/q42#"
-  ecopunk: "https://ecopunk.org/ontology/biosphere#"
+  "@vocab": "https://ns.civics.au/qualiadb/schema/q42#"
+  ecopunk: "https://ns.civics.au/ecopunk/ontology/biosphere#"
   dwc: "http://rs.tdwg.org/dwc/terms/"
   uberon: "http://purl.obolibrary.org/obo/UBERON_"
   dct: "http://purl.org/dc/terms/"
-"@id": "https://ecopunk.org/entity/taxa/phascolarctos-cinereus"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/phascolarctos-cinereus"
 "@type":
   - "HypermediaAssetManifest"
   - "SpeciesEmbodiment"
@@ -23,7 +23,7 @@ fiction: false
 quality_profile: "production16"
 export_ai_tools: true
 dct:creator: "Timothy Charles Holborn"
-dct:license: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+dct:license: "CC-BY-NC-ND-4.0"
 biodiversity_identifiers:
   scientific_name: "Phascolarctos cinereus (Goldfuss, 1817)"
   family: "Phascolarctidae"
@@ -82,3 +82,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:8de24c5fd0a5044d469dc2f9ff54a1057c02ce5bb23d3c7145b4511f903b5bbc"
   pre_upgrade_sha256: "8de24c5fd0a5044d469dc2f9ff54a1057c02ce5bb23d3c7145b4511f903b5bbc"
+
+spatial_boundaries:
+  aabb_min_m: [-0.1642, 0.222, -0.0704]
+  aabb_max_m: [0.1865, 0.7648, 0.1862]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

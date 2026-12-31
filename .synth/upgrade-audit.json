@@ -1,7 +1,7 @@
 {
   "slug": "phascolarctos-cinereus",
   "root_kind": "eco-intent",
-  "local_path": "C:\\github\\eco-intent\\phascolarctos-cinereus",
+  "local_path": "<workspace>\eco-intent\\phascolarctos-cinereus",
   "target_github_repo": "https://github.com/intenteco/phascolarctos-cinereus",
   "family_id": "fauna_species",
   "batch_wave": "Wave 2 — IntentEco Fauna & Canopy Taxa Upgrade",

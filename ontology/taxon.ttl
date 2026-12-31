@@ -36,7 +36,7 @@
 # ============================================================================
 
 qualia:phascolarctos_cinereus a dwc:Taxon , rdfs:Class , dcat:Dataset ;
-    owl:sameAs q42taxon:phascolarctos_cinereus ;
+    qualia:hasQualifiedIdentifier q42taxon:phascolarctos_cinereus ;
     dct:identifier <urn:qualia:taxon:phascolarctos_cinereus> ,
                    <did:q42:taxon:phascolarctos_cinereus> ;
     rdfs:label "Koala"@en ;
@@ -96,7 +96,7 @@ qualia:phascolarctos_cinereus a dwc:Taxon , rdfs:Class , dcat:Dataset ;
 
 q42taxon:phascolarctos_cinereus a dwc:Taxon ;
     dct:identifier <did:q42:taxon:phascolarctos_cinereus> ;
-    owl:sameAs qualia:phascolarctos_cinereus ;
+    qualia:hasQualifiedIdentifier qualia:phascolarctos_cinereus ;
     rdfs:label "Phascolarctos cinereus Q42 DID Taxon Locator"@en .
 
 # Authoritative Bibliographic & Biodiversity Sources

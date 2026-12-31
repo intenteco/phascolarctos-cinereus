@@ -58,7 +58,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 376944,
-    "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-pcin-06b-r7\\phascolarctos-cinereus.10d",
+    "path": "\\/?/<workspace>/synth/production/intenteco-pcin-06b-r7/phascolarctos-cinereus.10d",
     "sha256": "2667fd4ed50596073e6b37ceaef264a83d593bdf2f2131052bb6616b68663ea4"
   },
   "textures": {
