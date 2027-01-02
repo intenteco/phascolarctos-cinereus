@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1464576,
-    "path": "\\\\?\\C:\\github\\eco-intent\\phascolarctos-cinereus\\dist\\phascolarctos-cinereus-pbr.10d",
+    "path": "phascolarctos-cinereus/dist/phascolarctos-cinereus-pbr.10d",
     "sha256": "6067cfd36ad5e124a3ba068bf99141fbb3ace275bf3cc8c82121bf04d6fcade7"
   },
   "textures": {
     "asset_key": "outputs/phascolarctos-cinereus-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\phascolarctos-cinereus\\dist\\phascolarctos-cinereus.hmc",
+    "hmc_path": "phascolarctos-cinereus/dist/phascolarctos-cinereus.hmc",
     "hmc_sha256": "ad8508e496044a52038f8a1d203489e5f7c2cd96ee6f6802f2a7b1854bd881c0",
     "requested": 2,
     "resident": 2

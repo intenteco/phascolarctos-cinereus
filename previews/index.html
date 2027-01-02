@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>Synth .10d Preview · \\?\C:\github\eco-intent\phascolarctos-cinereus\dist\phascolarctos-cinereus-pbr.10d</title><style>
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>Synth .10d Preview · phascolarctos-cinereus/dist/phascolarctos-cinereus-pbr.10d</title><style>
 :root {
   --background: #0a1014;
   --surface: #0f171d;
@@ -370,7 +370,7 @@ input[type="text"]:focus, input[type="search"]:focus, textarea:focus {
   <main class="max-w-5xl mx-auto space-y-4">
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 shadow-sm space-y-3">
       <div class="text-xs font-mono uppercase tracking-wider text-[var(--muted-foreground)]">synth.native-10d-preview/v1 · Volumetric Turntable</div>
-      <h1 class="text-lg font-semibold font-mono truncate">\\?\C:\github\eco-intent\phascolarctos-cinereus\dist\phascolarctos-cinereus-pbr.10d</h1>
+      <h1 class="text-lg font-semibold font-mono truncate">phascolarctos-cinereus/dist/phascolarctos-cinereus-pbr.10d</h1>
       <div class="text-xs font-mono text-[var(--muted-foreground)]">SHA-256: 6067cfd36ad5e124a3ba068bf99141fbb3ace275bf3cc8c82121bf04d6fcade7 (1464576 B)</div>
       <div class="flex flex-wrap items-center gap-3 pt-2 border-t border-[var(--border)]">
         <button id="motion-play-btn" onclick="toggleMotionPlay()" class="px-3 py-1 rounded-md text-xs font-mono font-semibold border border-[var(--border)] bg-[var(--primary)] text-[var(--primary-foreground)]">Play Motion</button>
@@ -459,13 +459,13 @@ input[type="text"]:focus, input[type="search"]:focus, textarea:focus {
   &quot;scope&quot;: &quot;native readback PNG projection; not model acceptance or an adapter capability receipt&quot;,
   &quot;source&quot;: {
     &quot;bytes&quot;: 1464576,
-    &quot;path&quot;: &quot;\\\\?\\C:\\github\\eco-intent\\phascolarctos-cinereus\\dist\\phascolarctos-cinereus-pbr.10d&quot;,
+    &quot;path&quot;: &quot;phascolarctos-cinereus/dist/phascolarctos-cinereus-pbr.10d&quot;,
     &quot;sha256&quot;: &quot;6067cfd36ad5e124a3ba068bf99141fbb3ace275bf3cc8c82121bf04d6fcade7&quot;
   },
   &quot;textures&quot;: {
     &quot;asset_key&quot;: &quot;outputs/phascolarctos-cinereus-pbr.10d&quot;,
     &quot;auto_discovered&quot;: false,
-    &quot;hmc_path&quot;: &quot;C:\\github\\eco-intent\\phascolarctos-cinereus\\dist\\phascolarctos-cinereus.hmc&quot;,
+    &quot;hmc_path&quot;: &quot;phascolarctos-cinereus/dist/phascolarctos-cinereus.hmc&quot;,
     &quot;hmc_sha256&quot;: &quot;ad8508e496044a52038f8a1d203489e5f7c2cd96ee6f6802f2a7b1854bd881c0&quot;,
     &quot;requested&quot;: 2,
     &quot;resident&quot;: 2
@@ -553,7 +553,7 @@ input[type="text"]:focus, input[type="search"]:focus, textarea:focus {
     function submitViewportAnnotation() {
       var comment = (document.getElementById('ann-comment') || {}).value || '';
       var status = document.getElementById('ann-status');
-      var payload = { file: '\\?\C:\github\eco-intent\phascolarctos-cinereus\dist\phascolarctos-cinereus-pbr.10d', lane: 'working', frame_index: currentViewIndex, comment: comment, rating: 3 };
+      var payload = { file: 'phascolarctos-cinereus/dist/phascolarctos-cinereus-pbr.10d', lane: 'working', frame_index: currentViewIndex, comment: comment, rating: 3 };
       fetch('http://127.0.0.1:8787/api/project/annotations', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
